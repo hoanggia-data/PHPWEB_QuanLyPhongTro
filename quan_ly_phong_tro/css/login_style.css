@@ -1,0 +1,163 @@
+/* login_style.css hoặc thêm vào style.css */
+body.login-page { /* Class riêng cho trang login */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5; /* Màu nền nhẹ nhàng hơn */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.login-container {
+    background-color: #fff;
+    padding: 30px 40px; /* Tăng padding */
+    border-radius: 10px; /* Bo tròn hơn */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Bóng đổ rõ hơn */
+    width: 100%;
+    max-width: 400px; /* Giới hạn chiều rộng form */
+    text-align: center;
+}
+
+.login-container h2 {
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 1.8em; /* Tăng kích thước tiêu đề */
+    font-weight: 600;
+}
+
+.login-container .form-group {
+    margin-bottom: 20px; /* Tăng khoảng cách giữa các group */
+    text-align: left; /* Căn trái label */
+    position: relative; /* Cho icon */
+}
+
+.login-container .form-group label {
+    display: block;
+    margin-bottom: 8px; /* Tăng khoảng cách label và input */
+    color: #555;
+    font-weight: 500; /* Giảm độ đậm */
+    font-size: 0.9em;
+}
+
+.login-container .form-group input[type="text"],
+.login-container .form-group input[type="password"] {
+    width: 100%;
+    padding: 12px 15px; /* Tăng padding input */
+    padding-left: 40px; /* Dành chỗ cho icon */
+    border: 1px solid #ddd;
+    border-radius: 6px; /* Bo tròn input */
+    box-sizing: border-box;
+    font-size: 0.95em;
+    transition: border-color 0.3s ease;
+}
+
+.login-container .form-group input[type="text"]:focus,
+.login-container .form-group input[type="password"]:focus {
+    border-color: #3498db; /* Màu border khi focus */
+    outline: none; /* Bỏ outline mặc định */
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2); /* Thêm shadow nhẹ khi focus */
+}
+
+.login-container .form-group .input-icon {
+    position: absolute;
+    left: 12px;
+    top: calc(50% + 6px); /* Điều chỉnh vị trí icon cho thẳng hàng sau label */
+    transform: translateY(-50%);
+    color: #aaa;
+    font-size: 1.1em;
+}
+
+
+.login-container button[type="submit"] {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #3498db; /* Màu nút chính */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 500;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    margin-top: 10px; /* Thêm khoảng cách trên nút */
+}
+
+.login-container button[type="submit"]:hover {
+    background-color: #2980b9; /* Màu nút khi hover */
+}
+.login-container button[type="submit"]:active {
+    transform: scale(0.98); /* Hiệu ứng nhấn nút */
+}
+
+
+.login-container .message {
+    padding: 12px 15px; /* Tăng padding thông báo */
+    margin-bottom: 20px;
+    border-radius: 6px;
+    font-weight: 500; /* Giảm độ đậm */
+    font-size: 0.9em;
+    text-align: left; /* Căn trái nội dung thông báo */
+    border: 1px solid transparent;
+}
+
+.login-container .message.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border-color: #f5c6cb;
+}
+
+.login-container .message.success {
+    background-color: #d4edda;
+    color: #155724;
+    border-color: #c3e6cb;
+}
+
+.login-container .links {
+    margin-top: 20px;
+    font-size: 0.85em; /* Chữ nhỏ hơn cho link */
+    color: #555;
+}
+
+.login-container .links a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-container .links a:hover {
+    text-decoration: underline;
+}
+
+.login-container .options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 0.85em;
+}
+.login-container .options .remember-me {
+    display: flex;
+    align-items: center;
+}
+.login-container .options .remember-me input[type="checkbox"] {
+    margin-right: 5px;
+    accent-color: #3498db; /* Màu checkbox */
+}
+.login-container .options .remember-me label {
+    color: #555;
+    font-weight: normal; /* Bỏ bold cho label checkbox */
+    margin-bottom: 0; /* Reset margin cho label checkbox */
+}
+
+/* Responsive cho màn hình nhỏ hơn */
+@media (max-width: 480px) {
+    .login-container {
+        padding: 20px;
+    }
+    .login-container h2 {
+        font-size: 1.6em;
+    }
+}
